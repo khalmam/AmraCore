@@ -5,7 +5,6 @@ __pycache__/
 
 # Virtualenv
 venv/
-.env
 
 # Django
 *.sqlite3
@@ -13,8 +12,12 @@ staticfiles/
 media/
 
 # IDEs
-.vscode/
 .idea/
 
 # Docker
-.env.*
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
